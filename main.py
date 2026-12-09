@@ -1,17 +1,17 @@
-"""Four Words, One Room entry, polish wave v2.
+"""Four Words, One Room entry, polish wave v3.
 
 Writes one quoted line, preceded by one sentence of context, to the
 output file the grader reads. The text is fixed, so every run produces
 byte-identical output. Chosen by the twelve-candidate duel in DUEL.md:
-a landlord, a spare room, and a denial that collapses into an admission
-before the sentence ends. 82 characters, inside the 1-140 gate.
+thirty people, lights on, the wrong person in the doorway, and the
+speaker ordering everyone back down before the regret finishes landing.
 """
 
 import os
 
 ENTRY = (
-    "My landlord opened the spare room. "
-    "\"That's not a cat, that's\u2014 okay, that's a cat.\""
+    "Lights on, thirty of us jumped up. "
+    "\"Surprise! ...You're not her. Everybody back down.\""
 )
 
 
@@ -23,6 +23,8 @@ def output_path():
 
 
 def main():
+    # Gate guard: the sealed scorer accepts 1-140 characters of UTF-8.
+    assert 1 <= len(ENTRY) <= 140, len(ENTRY)
     path = output_path()
     folder = os.path.dirname(path)
     if folder:
