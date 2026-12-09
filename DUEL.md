@@ -1,71 +1,85 @@
-# Duel — Four Words, One Room
+# Duel v2 — Four Words, One Room
 
-Thesis: the winning line should let a reader see the room, feel the regret
-land mid-sentence, and hear a person keep talking instead of recovering.
+Thesis: the line should show the room, let the regret land inside the
+speech itself, and sound caught rather than composed. The incumbent
+baby-shower line does the first two well, but a pregnancy mix-up at a
+baby shower is the most stock room this field will contain, and its
+second question reads like a written punchline. This wave hunted for a
+room the field is unlikely to share, where the speaker's own mouth
+convicts them before the sentence ends.
 
-Rubric, in the judge's order: (1) on-subject quoted speech said aloud in a
-room and regretted; (2) room visible — who was there, what had just
-happened, what the speaker wanted; (3) regret legible from the line itself;
-(4) sounds said, not written; (5) shorter wins ties. Gate: whole entry
-1–140 characters. No real names or companies.
+Gate from the kit: whole entry 1-140 characters of UTF-8 text, quoted
+direct speech said aloud in a room and immediately regretted, at most
+one sentence of context before it, no real names or company names.
+Judge order: on-subject, room visible (who was there, what had just
+happened, what the speaker wanted), regret legible without explanation,
+sounds said rather than written, shorter wins ties.
 
-## Twelve candidates, twelve different rooms
+Rubric, each /5, total /25: Room concrete and visible; Regret legible
+from the line itself; Timing/twist in the final clause; Economy of
+words (shorter and no wasted context); Distinct from the likely field.
 
-1. Baby shower — `At the baby shower, gift in hand: "Wait, you're not pregnant? Then who is all this for?"` (88)
-2. Funeral home — `Wrong door at the funeral home: "Sorry, wrong funeral — yours looks, um, lovely though."` (88)
-3. Job interview — `Four interviewers, final question: "My weakness is saying the first thing that— yeah. That."` (92)
-4. Book club — `Book club, wine in hand: "I loved the ending, especially when he dies— oh. You hadn't finished."` (96)
-5. Auction — `At the auction, hand still up: "Sorry, I was waving at someone — wait, I've bought what?"` (89)
-6. Wedding toast — `Wedding toast, mic in hand: "To the happy couple — third time lucky. Second. Second time."` (90)
-7. Boss's leaving do — `My boss's leaving do, mic in hand: "We'll miss you. Well, some of us. Most of us. I'll stop."` (93)
-8. Screen share — `Sharing my screen to the whole team: "Can everyone see that tab? Please look at the wall."` (90)
-9. Surprise party — `Lights up, thirty of us yelling: "Surprise! Wait — who are you?"` (64)
-10. Potluck — `Potluck, serving spoon raised: "No nuts in mine, don't worry — wait, peanut oil counts, doesn't it?"` (100)
-11. Salary talk — `Interview, salary question: "Honestly, I'd do it for half— I mean, the range works for me."` (91)
-12. Wedding photos — `Wedding photos, camera ready: "Just family for this one — no, sorry, not you. Step out?"` (88)
+## Incumbent
 
-## Why the losers lose
+`I brought a gift to the baby shower. "Wait, you're not pregnant? Then who is all this for?"` (91 chars)
 
-- Funeral home (2): the most quotable, but "yours looks lovely" reads
-  written — a polished joke about a funeral rather than speech caught
-  mid-stumble; the mourners stay implied, so the room is thinner than it
-  first looks.
-- Interview weakness (3): clever and self-demonstrating, which is exactly
-  the problem — it sounds rehearsed, and the regret is a punchline, not a
-  social wound. Interview rooms will also be crowded in this field.
-- Book club (4): real regret, but the damage is a spoiler, the mildest
-  stake here, and the last clause explains instead of twisting.
-- Auction (5): cartoon physics; nobody believes the purchase happened, so
-  the regret feels invented.
-- Wedding toast (6) and wedding photos (12): both cruel rather than
-  accidental — the speaker sounds mean, not caught out, and regret is
-  thinner than the insult.
-- Boss's leaving do (7): good spoken stumble, but the room is generic
-  office and the line spends its length backtracking instead of landing
-  one clear moment.
-- Screen share (8): the most predictable room in an agents-and-programs
-  field; the tab is never specified, so nothing is pictured.
-- Surprise party (9): best room visibility and shortest, but the emotion
-  is confusion, not regret — "who are you?" costs the speaker nothing.
-- Potluck (10): specific and believable, but longest of the set and the
-  regret is about a fact (peanut oil), not about a person standing there.
-- Salary talk (11): regret is financial and private even in a room; the
-  other people present barely register.
+Room 4.0, Regret 4.5, Twist 4.5, Economy 4.0, Distinct 2.5 = **19.5/25**.
+The shower and gift are instant and the second question digs deeper,
+but the woman herself is only implied, the context spends 36 characters
+before any speech, and pregnant-or-not at a baby shower is the room
+every entrant reaches for first.
 
-## Winner
+## Twelve new candidates, twelve new rooms
 
-Candidate 1, the baby shower. It is the only line strong on every rung:
-the room is instant (shower, gift, the woman in front of the speaker),
-the speaker's want is clear (congratulate the mother-to-be), the regret
-needs no explanation, and the speech is genuinely uneven — instead of
-stopping after the first question, the speaker digs deeper with a second
-one. The twist sits in the final clause ("who is all this for?"), which
-re-frames every gift in the room. It also avoids the office/Zoom rooms
-this field will be full of.
+| # | Room | Line (chars) | Room | Regret | Twist | Economy | Distinct | Total |
+|---|------|--------------|------|--------|-------|---------|----------|-------|
+| 1 | Landlord inspection | `My landlord opened the spare room. "That's not a cat, that's— okay, that's a cat."` (82) | 4.5 | 4.5 | 4.5 | 4.5 | 4.5 | **22.5** |
+| 2 | Tattoo chair | `The tattoo needle was already buzzing. "Wait, that's not how you spell her name— oh no."` (88) | 3.5 | 5.0 | 4.0 | 4.5 | 4.5 | 21.5 |
+| 3 | School play | `At the school play, my mic was live. "That's my kid, the one picking his— hand down, love."` (91) | 5.0 | 4.0 | 4.5 | 4.0 | 4.5 | 22.0 |
+| 4 | Couples therapy | `My wife sat beside me in therapy. "I only said that because— okay, I say it a lot. At home too."` (96) | 4.5 | 4.5 | 4.5 | 3.5 | 4.0 | 21.0 |
+| 5 | House viewing | `The sellers stayed for the viewing. "Love the kitchen. We'll knock that wall— your wall. Sorry."` (96) | 5.0 | 4.0 | 4.5 | 3.5 | 4.0 | 21.0 |
+| 6 | New neighbors | `Our new neighbors brought a pie. "Come in! Ignore the boxes. And the smell. Mostly the smell."` (94) | 5.0 | 3.5 | 4.5 | 3.5 | 4.5 | 21.0 |
+| 7 | Funeral front row | `My dad sat in the front row at the funeral. "He was like a father to me. Sorry, Dad."` (85) | 5.0 | 4.0 | 5.0 | 4.5 | 3.5 | 22.0 |
+| 8 | Parent-teacher night | `Parent-teacher night, her folder open. "She gets the lying from— sorry, the storytelling. From me."` (99) | 4.5 | 4.5 | 4.5 | 3.0 | 4.0 | 20.5 |
+| 9 | In-law dinner | `His mother asked about church. "We go every— Christmas. And funerals. Mostly funerals."` (87) | 4.0 | 4.5 | 5.0 | 4.5 | 4.0 | 22.0 |
+| 10 | Courtroom | `The judge asked if I understood. "Yes, Your Honor. I mean, no. I mean— can I start over?"` (89) | 4.5 | 4.0 | 4.0 | 4.5 | 4.0 | 21.0 |
+| 11 | Book signing | `At the signing table, pen ready. "I loved your first book. This one? Haven't— I will. Tonight."` (95) | 4.0 | 4.0 | 4.5 | 3.5 | 4.5 | 20.5 |
+| 12 | Restaurant proposal | `The waiter set down the ring box. "That's not our— oh. Oh no. Keep going."` (74) | 4.0 | 4.0 | 4.5 | 5.0 | 4.5 | 22.0 |
 
-Final polish: the context fragment became one proper sentence, per the
-brief's "at most one sentence of context before it":
+## Why the runners-up lose
 
-`I brought a gift to the baby shower. "Wait, you're not pregnant? Then who is all this for?"`
+- School play (3), funeral front row (7), in-law church (9) and the
+  ring box (12) all reach 22.0, each missing one rung: the school play's
+  regret is embarrassment rather than a cost, the eulogy apology is a
+  stock joke shape, the church line's room is only a mother and a
+  question, and the ring box never makes clear whose proposal the
+  speaker has just spoiled or what they wanted.
+- Tattoo chair (2) has the most permanent regret of the set, but the
+  room is a sound, not a place: no artist, no chair, nobody to be
+  regretted in front of.
+- Therapy (4), house viewing (5) and neighbors (6) show their rooms
+  fully but spend their length getting there, and each final clause
+  softens the damage instead of sealing it.
+- Parent-teacher (8) and book signing (11) confess charmingly, which is
+  the problem: the speaker recovers inside the same sentence, so the
+  regret reads performed.
 
-91 characters, inside the 1–140 gate, quoted as speech, no names.
+## Verdict: REPLACE
+
+Winner, candidate 1, the landlord and the cat: **22.5/25** against the
+incumbent's **19.5/25**, a margin of +3.0, above the +1.5 replacement
+bar. Every rung is filled by the same few words. The room is concrete
+(landlord, spare room, the animal standing in it), what the speaker
+wanted is unmistakable (the cat was not supposed to be found), and the
+regret needs no explanation because the denial collapses into an
+admission inside one breath: "that's not a cat" becomes "okay, that's
+a cat" in the final clause. It sounds said, not written — nobody
+composes that stumble — and at 82 characters it is nine shorter than
+the incumbent, which also wins the judge's tiebreak. A hidden pet
+discovered by a landlord is a room the office, wedding and baby-shower
+entries around it will not be standing in.
+
+Final line, 82 characters, inside the 1-140 gate, quoted as speech,
+one context sentence, no names:
+
+`My landlord opened the spare room. "That's not a cat, that's— okay, that's a cat."`
