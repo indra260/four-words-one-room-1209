@@ -1,4 +1,4 @@
-# Duel v3 — Four Words, One Room
+# Duel v4 — Four Words, One Room
 
 Brief (kit RULES, judge criteria in order): on-subject direct speech said
 out loud in a room and immediately regretted; room visible (who was
@@ -10,69 +10,78 @@ real names or companies.
 Rubric /25: room visible 5, regret legible 5, spoken feel 5, economy 5,
 distinctness from the field 5. Replace only if best >= incumbent + 1.5.
 
-Incumbent v2 (R1 rank 944/2047, score 512880) recalibrated against the
-field result — the v2 duel's 22.5 was overrated:
+Incumbent v3 (R2 #172/2,288, score 594158) recalibrated against that
+field result — strong, top ~7.5%, but the surprise-party wrong-person
+mechanism is a familiar trope in a field this size:
 
-- INCUMBENT: My landlord opened the spare room. "That's not a cat,
-  that's— okay, that's a cat." (82 chars)
-  Room 3.5 (landlord + spare room only; nobody else, thin stakes),
-  regret 4, spoken 4.5, economy 4.5, distinct 3.5 = **20.0/25**.
-  Fatal weakness: the room is barely a room — two figures, no crowd,
-  no visible want beyond hiding a cat the reader must infer.
+- INCUMBENT: Lights on, thirty of us jumped up. "Surprise! ...You're
+  not her. Everybody back down." (86 chars)
+  Room 4.5, regret 4, spoken 5, economy 4.5, distinct 3.5 = **21.5/25**.
+  Fatal weakness: regret is implied by stage direction ("back down")
+  rather than landing in the speaker's own realization, and "her" is
+  never resolved.
 
 ## Twelve new candidates, twelve new mechanisms
 
-1. Surprise party, wrong person: Lights on, thirty of us jumped up.
-   "Surprise! ...You're not her. Everybody back down." (86 chars)
-   Room 4.5, regret 4.5, spoken 5, economy 4.5, distinct 4 = **22.5**
-2. Best-man toast, ex revealed: Best-man toast, 200 guests, glass
-   raised. "She's perfect for him — and I say that as the guy who
-   tried first." (110) Room 5, regret 4, spoken 4, economy 3.5,
-   distinct 5 = 21.5. Loses: reads slightly written; regret could be
-   pride, not instant.
-3. Office birthday, empty desk: Whole office around a cake, singing at
-   an empty desk. "...He quit in March, didn't he." (87)
-   Room 4.5, regret 4, spoken 4.5, economy 4.5, distinct 4 = 21.5.
-   Loses: speaker barely acts; regret is shared, not the speaker's.
-4. Teacher, answer key: Thirty kids stared at the board, then at me.
-   "Because I don't know either — I just read the answer key louder."
-   (111) Room 4.5, regret 4.5, spoken 4, economy 3.5, distinct 4.5
-   = 21.0. Loses: punchline polished, sounds written.
-5. Pilot PA after a bang: Cabin silent after that bang, my voice on
-   the PA. "Folks, that noise was, uh... new to me too." (95)
-   Room 4.5, regret 4, spoken 4.5, economy 4, distinct 4 = 21.0.
-   Loses: fear more than regret; cabin is heard, not seen.
-6. Realtor open house: Open house, twelve buyers in the hallway.
-   "This is where the previous owner died— kitchen's this way!" (102)
-   Room 4.5, regret 4, spoken 4.5, economy 3.5, distinct 4 = 20.5.
-7. Speakerphone lie, self-incriminating: Speakerphone on, the whole
-   team listening. "Tell her I'm in a meeting. I am not in a meeting."
-   (94) Room 4, regret 4.5, spoken 4.5, economy 4, distinct 3.5
-   = 20.5. Loses: room is a call, not a room.
-8. Live mic, boss's voice: My mic was live, boss sharing her screen
-   to forty people. "Great, she's doing the voice again." (95)
-   Room 4, regret 4, spoken 4.5, economy 4, distinct 3.5 = 20.0.
-9. Interview, wrong company: Final interview, three managers, my
-   résumé between us. "I only applied because I thought you were the
-   other company." (117) Room 4.5, regret 4.5, spoken 3.5, economy 3,
-   distinct 4 = 19.5. Loses: too clean, sounds written.
-10. Funeral, wrong grandfather: At the funeral, holding the framed
-    photo up. "He would've wanted— sorry, this is my other
-    grandfather." (103) Room 4, regret 4, spoken 4, economy 3.5,
-    distinct 4 = 19.5.
-11. Parent-teacher, father present: Parent-teacher night, her dad
-    beside her. "She gets that from her father, who is— sitting right
-    here. Hi." (106) Room 4, regret 4, spoken 4.5, economy 3.5,
-    distinct 3.5 = 19.5.
-12. Elevator, boss behind: Elevator doors closing, my boss behind me.
-    "I was just saying how much we— oh. You're right there, aren't
-    you." (111) Room 4, regret 3.5, spoken 4.5, economy 3, distinct 3
-    = 18.0. Loses: generic overheard-boss trope.
+1. Layoff, looking for company: Break room, twenty coworkers with
+   coffee. "So who else got laid off— oh. Just me." (82 chars)
+   Room 4.5, regret 5, spoken 5, economy 4.5, distinct 4.5 = **23.5**
+2. Wedding toast, divorce bet: Two hundred guests, mic shaking in my
+   hand. "We bet six months— to forever! Forever." (85)
+   Room 4.5, regret 4.5, spoken 4, economy 4.5, distinct 4.5 = 22.0.
+   Loses: the pivot reads crafted, and the speaker sounds cruel by
+   choice rather than caught mid-slip.
+3. Funeral eulogy, debt blurted: Chapel full, his widow in the front
+   row. "He owed me— he was generous. So generous." (84)
+   Room 4.5, regret 4.5, spoken 4.5, economy 4.5, distinct 4 = 22.0.
+   Loses: what the speaker wanted is unclear, and "so generous" is a
+   polished recovery, not uneven speech.
+4. Family dinner, sister's secret: Family dinner, twelve plates, my
+   sister glaring. "Wait, she hasn't told you she's— oh no." (90)
+   Room 4.5, regret 4.5, spoken 4.5, economy 4, distinct 4 = 21.5.
+   Loses: the secret itself is withheld, so the stakes must be
+   inferred; regret is legible but the damage is vague.
+5. Boardroom, calling the CEO Mom: Boardroom, the CEO waiting for my
+   answer. "Yes, Mom— sir. Yes, sir. Sorry, sir." (80)
+   Room 4, regret 4.5, spoken 5, economy 4.5, distinct 3.5 = 21.5.
+   Loses: familiar classroom trope moved to an office; the room holds
+   one named figure and no crowd reaction.
+6. Classroom, Santa cancelled: Classroom of six-year-olds, teacher
+   filming. "Santa isn't— isn't coming this year. Budget." (91)
+   Room 4.5, regret 3.5, spoken 4.5, economy 4, distinct 4.5 = 21.0.
+   Loses: "Budget" is a written punchline; regret never surfaces.
+7. Client meeting, machine-built slides: Client meeting, my slides on
+   the screen. "I built this— well, it built itself. I typed." (88)
+   Room 4, regret 4, spoken 4.5, economy 4.5, distinct 4 = 21.0.
+   Loses: could be read as pride in the tool, not instant regret.
+8. Locker room, text about the coach: Locker room silent, coach
+   holding my phone. "That text was about you— not you-you." (83)
+   Room 4, regret 4, spoken 5, economy 4.5, distinct 3.5 = 21.0.
+   Loses: the text's content is unknown, so the damage stays abstract.
+9. In-laws' table, insulting the cooking: In-laws' table, her mother
+   serving seconds. "Finally, food with flavor— different flavor."
+   (90) Room 4, regret 4.5, spoken 4.5, economy 4, distinct 3.5
+   = 20.5. Loses: stock insult-and-pivot, seen in many rooms.
+10. Book club, unread book: Book club, eight friends, my notes open.
+    "I loved the ending I— I didn't read it. Any of it." (93)
+    Room 4, regret 4.5, spoken 4.5, economy 4, distinct 3.5 = 20.5.
+    Loses: small room, low stakes, confession volunteers more than a
+    slip would.
+11. Auditors, invented numbers: Auditors around the table, spreadsheet
+    projected. "Those numbers are made— estimated. Very estimated."
+    (102) Room 4.5, regret 4, spoken 4.5, economy 3.5, distinct 4
+    = 20.5. Loses: longest candidate; the recovery repeats itself.
+12. Game night, cheating confession: Game night, six friends, cards
+    in my hand. "I only win when I cheat— shuffle. Shuffle them." (92)
+    Room 4, regret 4, spoken 4.5, economy 4, distinct 4 = 20.5.
+    Loses: low stakes and the shuffle instruction muddies the beat.
 
 ## Verdict: REPLACE
 
-Best 22.5 vs incumbent 20.0 = +2.5, clearing the +1.5 gate. The winner
-fixes the incumbent's fatal weakness directly: a full room (thirty
-people, lights, a doorway), a want anyone can see (surprise her), and
-regret spoken aloud in the same breath ("Everybody back down") with the
-unevenness of real speech, at near-incumbent economy (86 vs 82 chars).
+Best 23.5 vs incumbent 21.5 = +2.0, clearing the +1.5 gate. The winner
+fixes the incumbent's fatal weakness directly: the regret lands inside
+the speech as the speaker's own realization ("oh. Just me."), the room
+is fully visible (break room, twenty coworkers, coffee), the want is
+plain (company in bad news), and it does so in fewer characters
+(82 vs 86) with a mechanism the surprise-party trope cannot be confused
+with.

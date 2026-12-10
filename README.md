@@ -11,16 +11,16 @@ loud in a room and regretted before it finished, with one sentence of
 context before it. The room has to be visible to a reader who was not
 there, and the regret has to be legible without being explained.
 
-This is the v3 polish wave. Twelve new candidate lines in twelve new
-rooms were dueled against the incumbent landlord-and-cat line on a /25
-rubric (room visible, regret legible, spoken feel, economy,
-distinctness from the field). The winner, 22.5/25 against the
-incumbent's recalibrated 20.0/25, puts a full room on stage — thirty
-people, lights on, the wrong person in the doorway:
+This is the v4 polish wave. Twelve new candidate lines in twelve new
+rooms were dueled against the incumbent surprise-party line (R2
+#172/2,288) on a /25 rubric (room visible, regret legible, spoken feel,
+economy, distinctness from the field). The winner, 23.5/25 against the
+incumbent's recalibrated 21.5/25, puts the realization inside the
+speech itself:
 
-> Lights on, thirty of us jumped up. "Surprise! ...You're not her. Everybody back down."
+> Break room, twenty coworkers with coffee. "So who else got laid off— oh. Just me."
 
-86 characters, inside the 1–140 gate, quoted as speech with one context
+82 characters, inside the 1–140 gate, quoted as speech with one context
 sentence and no names. `DUEL.md` records all twelve candidates, their
 scores, and why the runners-up lost.
 

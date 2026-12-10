@@ -1,17 +1,19 @@
-"""Four Words, One Room entry, polish wave v3.
+"""Four Words, One Room entry, polish wave v4.
 
 Writes one quoted line, preceded by one sentence of context, to the
 output file the grader reads. The text is fixed, so every run produces
 byte-identical output. Chosen by the twelve-candidate duel in DUEL.md:
-thirty people, lights on, the wrong person in the doorway, and the
-speaker ordering everyone back down before the regret finishes landing.
+twenty coworkers with coffee, a speaker looking for company in bad
+news, and the room answering with silence.
 """
 
 import os
 
+# One context sentence, then the quoted line. The regret lands inside
+# the speech itself: the question assumes company, the pause finds none.
 ENTRY = (
-    "Lights on, thirty of us jumped up. "
-    "\"Surprise! ...You're not her. Everybody back down.\""
+    "Break room, twenty coworkers with coffee. "
+    "\"So who else got laid off\u2014 oh. Just me.\""
 )
 
 
